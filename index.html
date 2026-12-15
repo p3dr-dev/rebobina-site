@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rebobina · Conserta, restaura e turbina eletrônicos</title>
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<meta name="description" content="Manutenção, restauração e modding de consoles, áudio vintage, celulares, notebooks e placas eletrônicas. Diagnóstico honesto, garantia de 90 dias.">
+<style>
+  :root{
+    --bg:#0e100a; --panel:#151a0e; --line:#2a3318;
+    --lime:#b7ff2a; --amber:#ffb52a; --cream:#f4f1e6; --muted:#a7ad98;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:10;background:rgba(14,16,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px}
+  .brand svg{width:34px;height:34px}
+  nav.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  nav.links a:hover{color:var(--cream)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  .hero{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding:80px 24px 56px}
+  .kicker{color:var(--amber);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:900;letter-spacing:-1px}
+  h1 span{color:var(--lime)}
+  .hero p{color:var(--muted);font-size:18px;margin:20px 0 28px;max-width:560px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-art{display:flex;justify-content:center}
+  .hero-art svg{width:min(320px,70vw);height:auto;filter:drop-shadow(0 0 40px rgba(183,255,42,.15))}
+  .chips{display:flex;gap:12px;flex-wrap:wrap;padding:0 24px 56px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13px;color:var(--muted)}
+  .chip b{color:var(--lime)}
+  section{padding:64px 24px}
+  .sec-head{margin-bottom:34px}
+  .sec-head h2{font-size:clamp(26px,3.5vw,38px);font-weight:900;letter-spacing:-.5px}
+  .sec-head p{color:var(--muted);margin-top:8px}
+  .grid{display:grid;gap:18px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card h3{font-size:18px;margin-bottom:10px}
+  .card ul{list-style:none;color:var(--muted);font-size:14px}
+  .card li{padding:4px 0 4px 18px;position:relative}
+  .card li::before{content:"";position:absolute;left:0;top:12px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+  .step .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--lime);color:#0e100a;font-weight:900;margin-bottom:14px}
+  .shots{grid-template-columns:repeat(3,1fr)}
+  .shot{aspect-ratio:4/3;border-radius:16px;border:1px dashed var(--line);background:linear-gradient(135deg,#151a0e,#0e100a);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;text-align:center;padding:16px}
+  .shop .card{display:flex;flex-direction:column;gap:10px}
+  .tag{align-self:flex-start;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);border:1px solid rgba(255,181,42,.35);padding:4px 10px;border-radius:999px}
+  .price{font-size:22px;font-weight:900;color:var(--lime)}
+  .shop .btn{margin-top:auto;justify-content:center}
+  .note{color:var(--muted);font-size:13px;margin-top:18px}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+  .contact h2{font-size:clamp(26px,3.5vw,38px);font-weight:900}
+  .contact p{color:var(--muted);margin-top:10px}
+  footer{border-top:1px solid var(--line);padding:28px 24px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;padding-top:48px}
+    .g4{grid-template-columns:1fr 1fr}
+    .g3,.shots,.contact{grid-template-columns:1fr}
+    nav.links{display:none}
+  }
+  @media(max-width:520px){.g4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg> REBOBINA</a>
+    <nav class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#como">Como funciona</a>
+      <a href="#loja">Loja</a>
+      <a href="#conteudo">Conteúdo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20o%20site%20da%20Rebobina%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="kicker">Manutenção · Restauração · Modding</div>
+      <h1>Seu eletrônico merece <span>uma segunda volta.</span></h1>
+      <p>Conserto, restauro e modernizo consoles, áudio vintage, celulares, notebooks e placas eletrônicas. Diagnóstico honesto, teste de 48h e garantia de 90 dias no serviço.</p>
+      <div class="cta">
+        <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20o%20site%20da%20Rebobina%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+        <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-art"><svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg></div>
+  </div>
+
+  <div class="wrap chips">
+    <div class="chip"><b>✓</b> Diagnóstico antes de cobrar</div>
+    <div class="chip"><b>✓</b> Garantia de 90 dias na mão de obra</div>
+    <div class="chip"><b>✓</b> Teste de 48h antes de entregar</div>
+    <div class="chip"><b>✓</b> Peças originais ou equivalentes</div>
+  </div>
+
+  <section id="servicos" class="wrap">
+    <div class="sec-head">
+      <div class="kicker">O que a gente faz</div>
+      <h2>Da manutenção simples ao mod que ninguém fez</h2>
+      <p>Se tem placa, a gente avalia. Sem promessa antes do diagnóstico.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card">
+        <h3>Consoles e games</h3>
+        <ul>
+          <li>Limpeza e pasta térmica</li>
+          <li>Porta HDMI, drift de Joy-Con</li>
+          <li>Troca de LED e drive</li>
+          <li>Mods físicos e upgrades</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Áudio e vintage</h3>
+        <ul>
+          <li>Recap de receivers e amplificadores</li>
+          <li>Restauração de rádios e toca-discos</li>
+          <li>Limpeza de potenciômetros</li>
+          <li>Conservação e valorização</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Celulares e notebooks</h3>
+        <ul>
+          <li>Troca de tela e bateria</li>
+          <li>Conector de carga</li>
+          <li>Limpeza e troca de pasta</li>
+          <li>Recuperação de dados (básica)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Placas em geral</h3>
+        <ul>
+          <li>Diagnóstico de componentes</li>
+          <li>Troca de capacitores e reguladores</li>
+          <li>Fontes e inversores</li>
+          <li>Equipamentos de áudio e vídeo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Como funciona</div>
+      <h2>Três passos, sem surpresa</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card step"><div class="num">1</div><h3>Manda o aparelho</h3><p style="color:var(--muted);font-size:14px">Chama no WhatsApp com fotos e o defeito. Combinamos entrega ou envio.</p></div>
+      <div class="card step"><div class="num">2</div><h3>Diagnóstico e orçamento</h3><p style="color:var(--muted);font-size:14px">Avalio, te explico o problema em bom português e você aprova antes de qualquer coisa.</p></div>
+      <div class="card step"><div class="num">3</div><h3>Conserto e teste</h3><p style="color:var(--muted);font-size:14px">Executo, testo por 48h e entrego com garantia de 90 dias no serviço.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Antes / depois</div>
+      <h2>Prova, não promessa</h2>
+      <p>Espaço reservado para as fotos dos serviços - troque pelos seus resultados.</p>
+    </div>
+    <div class="grid shots">
+      <div class="shot">foto antes/depois<br>console</div>
+      <div class="shot">foto antes/depois<br>áudio vintage</div>
+      <div class="shot">foto antes/depois<br>placa</div>
+    </div>
+  </section>
+
+  <section id="loja" class="wrap shop">
+    <div class="sec-head">
+      <div class="kicker">Loja</div>
+      <h2>Restaurados à venda</h2>
+      <p>Aparelhos revisados por mim, com laudo e garantia. Estoque pequeno e rotativo.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <span class="tag">Console</span>
+        <h3>Console retrô restaurado</h3>
+        <p style="color:var(--muted);font-size:14px">Limpo, recapado e testado. Acompanha controle revisado.</p>
+        <span class="price">em breve</span>
+        <a class="btn btn-ghost" href="https://wa.me/5511983448269?text=Oi%21%20Quero%20saber%20dos%20restaurados%20%C3%A0%20venda." target="_blank" rel="noopener">Avise-me</a>
+      </div>
+      <div class="card">
+        <span class="tag">Áudio</span>
+        <h3>Receiver vintage revisado</h3>
+        <p style="color:var(--muted);font-size:14px">Recap completo, som testado em bancada. Beleza de outra época.</p>
+        <span class="price">em breve</span>
+        <a class="btn btn-ghost" href="https://wa.me/5511983448269?text=Oi%21%20Quero%20saber%20dos%20restaurados%20%C3%A0%20venda." target="_blank" rel="noopener">Avise-me</a>
+      </div>
+      <div class="card">
+        <span class="tag">Periférico</span>
+        <h3>Controle / acessório</h3>
+        <p style="color:var(--muted);font-size:14px">Analógicos trocados, drift corrigido, botões revisados.</p>
+        <span class="price">em breve</span>
+        <a class="btn btn-ghost" href="https://wa.me/5511983448269?text=Oi%21%20Quero%20saber%20dos%20restaurados%20%C3%A0%20venda." target="_blank" rel="noopener">Avise-me</a>
+      </div>
+    </div>
+    <p class="note">A loja completa vai nascer no Nuvemshop (plano grátis). Este site já está pronto para publicar de graça no Netlify, GitHub Pages ou Cloudflare Pages.</p>
+  </section>
+
+  <section id="conteudo" class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Conteúdo</div>
+      <h2>Sucata virando segunda vida, todo dia</h2>
+      <p>Antes/depois, dicas de bancada e os bastidores dos lotes de sucata.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-ghost" href="https://instagram.com/rebobina" target="_blank" rel="noopener">Instagram @rebobina</a>
+      <a class="btn btn-ghost" href="https://tiktok.com/@rebobina" target="_blank" rel="noopener">TikTok @rebobina</a>
+      <a class="btn btn-ghost" href="https://youtube.com/@rebobina" target="_blank" rel="noopener">YouTube @rebobina</a>
+    </div>
+    <p class="note">Troque os @ acima pelos seus perfis reais.</p>
+  </section>
+
+  <section id="contato" class="wrap contact">
+    <div>
+      <div class="kicker">Contato</div>
+      <h2>Rebobinou, rodou.</h2>
+      <p>Atendo em São Paulo e região. Para outras cidades, consulte envio.</p>
+    </div>
+    <div class="card">
+      <h3>Fale direto comigo</h3>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:18px">WhatsApp: (11) 98344-8269 · resposta em horário comercial</p>
+      <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20o%20site%20da%20Rebobina%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© <span id="ano">2026</span> Rebobina · São Paulo - SP</span>
+  <span>Conserta · Restaura · Turbina</span>
+</footer>
+<script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+</body>
+</html>
