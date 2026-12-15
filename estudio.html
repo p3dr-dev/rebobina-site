@@ -72,7 +72,7 @@
 <script>
   const CLIENT_KEY = 'awmk9t6hr57vgqlk';
   const ESCOPO = 'user.info.basic,video.publish';
-  const REDIRECT = location.origin + '/estudio-callback.html';
+  const REDIRECT = new URL('estudio-callback.html', location.href).href;
   document.getElementById('redirect').textContent = REDIRECT;
   const estado = crypto.randomUUID();
   sessionStorage.setItem('tiktok_state', estado);

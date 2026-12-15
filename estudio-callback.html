@@ -90,7 +90,7 @@
       const r = await fetch(SERVIDOR + '/oauth/callback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ code, redirectUri: location.origin + '/estudio-callback.html' })
+        body: JSON.stringify({ code, redirectUri: location.href.split('?')[0] })
       });
       const dados = await r.json();
       if (!r.ok) {
