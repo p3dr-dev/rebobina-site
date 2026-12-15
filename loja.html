@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rebobina · Loja de restaurados</title>
+<meta name="description" content="Aparelhos restaurados à venda pela Rebobina: consoles, áudio vintage, controles e notebooks revisados, com laudo e garantia.">
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,16,10,.85);backdrop-filter:blur(10px);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px}
+  .brand svg{width:34px;height:34px}
+  nav.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  nav.links a:hover{color:var(--cream)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:15px}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  .btn-mini{background:var(--lime);color:#0e100a;padding:8px 14px;border-radius:10px;font-size:13px}
+  main{padding:56px 0 24px}
+  .kicker{color:var(--amber);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.1;font-weight:900;letter-spacing:-1px}
+  h1 span{color:var(--lime)}
+  .sub{color:var(--muted);font-size:18px;margin:16px 0 30px;max-width:660px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--muted)}
+  .chip.ativo{background:var(--lime);color:#0e100a;border-color:var(--lime);font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+  .thumb{position:relative;aspect-ratio:4/3;border-radius:12px;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;letter-spacing:2px;text-transform:uppercase}
+  .tag{position:absolute;top:10px;left:10px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);border:1px solid rgba(255,181,42,.35);padding:3px 9px;border-radius:999px}
+  .card h3{font-size:17px}
+  .card p{color:var(--muted);font-size:13px;flex:1}
+  .linha{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .preco{color:var(--lime);font-weight:900;font-size:15px}
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  .passo .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--lime);color:#0e100a;font-weight:900;margin-bottom:12px}
+  h2.secao{font-size:clamp(22px,3vw,30px);font-weight:900;margin:48px 0 14px}
+  .nota{margin-top:28px;border:1px dashed var(--line);border-radius:16px;padding:20px 22px;color:var(--muted);font-size:14px}
+  .nota b{color:var(--cream)}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 24px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.passos{grid-template-columns:1fr}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}nav.links{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg>
+      REBOBINA
+    </a>
+    <nav class="links">
+      <a href="index.html">Início</a>
+      <a href="index.html#servicos">Serviços</a>
+      <a href="precos.html">Preços</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="loja.html">Loja</a>
+    </nav>
+    <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Quero%20um%20or%C3%A7amento%20da%20Rebobina." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kicker">Loja</div>
+  <h1>Restaurados <span>à venda.</span></h1>
+  <p class="sub">Aparelhos que voltaram da bancada: revisados, testados por 48h e com laudo. Estoque pequeno e rotativo - o que está disponível aparece aqui e no WhatsApp.</p>
+
+  <div class="chips">
+    <span class="chip ativo">Todos</span>
+    <span class="chip">Games</span>
+    <span class="chip">Áudio</span>
+    <span class="chip">Acessórios</span>
+    <span class="chip">Notebooks</span>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Games</span><span class="ph">foto do restaurado</span></div>
+      <h3>Console retrô restaurado</h3>
+      <p>Limpo, recapado e testado. Acompanha controle revisado.</p>
+      <div class="linha"><span class="preco">em breve</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Áudio</span><span class="ph">foto do restaurado</span></div>
+      <h3>Receiver vintage recuperado</h3>
+      <p>Recap completo e som testado na bancada. Beleza de outra época.</p>
+      <div class="linha"><span class="preco">em breve</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Acessórios</span><span class="ph">foto do restaurado</span></div>
+      <h3>Controle sem drift</h3>
+      <p>Analógicos trocados, botões revisados e testado.</p>
+      <div class="linha"><span class="preco">em breve</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Notebooks</span><span class="ph">foto do restaurado</span></div>
+      <h3>Notebook revisado</h3>
+      <p>Limpeza, pasta nova e diagnóstico completo.</p>
+      <div class="linha"><span class="preco">em breve</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Games</span><span class="ph">foto do restaurado</span></div>
+      <h3>Portátil restaurado</h3>
+      <p>Tela, bateria e carcaça revisadas.</p>
+      <div class="linha"><span class="preco">em breve</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+
+    <div class="card">
+      <div class="thumb"><span class="tag">Encomenda</span><span class="ph">foto do restaurado</span></div>
+      <h3>Manda o seu</h3>
+      <p>Não achou o que queria? Conserto o seu aparelho.</p>
+      <div class="linha"><span class="preco">orçamento</span><a class="btn btn-mini" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20a%20loja%20de%20restaurados%20da%20Rebobina%20e%20quero%20saber%20o%20que%20tem%20dispon%C3%ADvel." target="_blank" rel="noopener">Quero esse</a></div>
+    </div>
+  </div>
+
+  <h2 class="secao">Como comprar</h2>
+  <div class="passos">
+    <div class="card passo"><div class="num">1</div><h3>Chame no WhatsApp</h3><p>Diga qual aparelho te interessou - mando fotos reais e o laudo.</p></div>
+    <div class="card passo"><div class="num">2</div><h3>Confirme a disponibilidade</h3><p>Estoque rotativo: reservo o aparelho com 50% de sinal.</p></div>
+    <div class="card passo"><div class="num">3</div><h3>Receba em casa</h3><p>Entrego em SP e envio para outras cidades combinado no WhatsApp.</p></div>
+  </div>
+
+  <div class="nota">
+    <b>Todos os restaurados têm:</b> teste de 48h, garantia de 90 dias na mão de obra e fotos reais antes da compra. Pagamento por Pix; envio com rastreio.
+  </div>
+</main>
+
+<footer class="wrap">
+  <span>© Rebobina · São Paulo - SP</span>
+  <span>Conserta · Restaura · Turbina</span>
+</footer>
+</body>
+</html>
