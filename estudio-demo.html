@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rebobina · Demo animada do estúdio</title>
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);padding:16px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:15px}
+  .brand svg{width:30px;height:30px}
+  .volta{font-size:13px;color:var(--muted)}
+  main{padding:36px 0 24px}
+  .kicker{color:var(--amber);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+  h1{font-size:clamp(24px,4vw,34px);font-weight:900;letter-spacing:-.5px}
+  .sub{color:var(--muted);margin:8px 0 22px;font-size:14px}
+  .painel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;transition:border-color .4s, box-shadow .4s}
+  .painel.ativo{border-color:rgba(183,255,42,.5);box-shadow:0 0 0 3px rgba(183,255,42,.08)}
+  .passo-titulo{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:12px;font-size:15px}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:var(--lime);color:#0e100a;font-weight:900;font-size:13px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border-radius:12px;font-weight:800;font-size:13px;border:none;cursor:pointer}
+  .btn-tiktok{background:#000;color:#fff;border:1px solid #444}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .nota{color:var(--muted);font-size:11px;margin-top:8px}
+  .conectado{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:13px;margin-top:10px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--lime)}
+  .campo{margin-bottom:12px}
+  .campo label{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:5px;font-weight:700}
+  .campo textarea, .campo select{width:100%;background:#0e100a;border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:10px 12px;font:inherit;font-size:13px}
+  .campo textarea{min-height:64px;resize:none}
+  .drop{border:2px dashed var(--line);border-radius:12px;padding:18px;text-align:center;color:var(--muted);font-size:12px;margin-bottom:12px;transition:all .4s}
+  .drop b{color:var(--cream);display:block;font-size:13px}
+  .drop.hover{border-color:var(--lime);background:rgba(183,255,42,.05)}
+  .drop.tem{border-style:solid;border-color:rgba(183,255,42,.4);color:var(--lime);text-align:left}
+  .escondido{display:none}
+  .sucesso{border:1px solid rgba(183,255,42,.4);background:rgba(183,255,42,.06);border-radius:12px;padding:14px;color:var(--lime);font-weight:700;font-size:13px}
+  .rodape{color:var(--muted);font-size:11px;margin-top:6px}
+  .cursor{position:fixed;z-index:99;width:20px;height:20px;pointer-events:none;transform:translate(-4px,-2px);transition:left .7s ease, top .7s ease;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))}
+  .cursor svg{width:20px;height:20px}
+  .cursor.clique{animation:clique .35s ease}
+  @keyframes clique{50%{transform:translate(-4px,-2px) scale(.72)}}
+  .replay{margin:6px 0 24px}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:18px 24px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="estudio.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg>
+      REBOBINA · DEMO
+    </a>
+    <a class="volta" href="estudio.html">← estúdio</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kicker">Demonstração animada</div>
+  <h1>Fluxo completo: conectar, preparar e publicar</h1>
+  <p class="sub">Esta página executa sozinha o fluxo do estúdio. Grave a tela com Xbox Game Bar (Win+G) ou OBS para produzir o vídeo de demonstração do TikTok Developers.</p>
+
+  <section id="p1" class="painel">
+    <div class="passo-titulo"><span class="num">1</span> Conectar com o TikTok</div>
+    <button id="btn-login" class="btn btn-tiktok" type="button">♪ Entrar com o TikTok</button>
+    <div id="conectado" class="conectado escondido"><span class="dot"></span> Conectado como @rebobina.eletronica</div>
+    <p class="nota">Login Kit · escopo user.info.basic</p>
+  </section>
+
+  <section id="p2" class="painel escondido">
+    <div class="passo-titulo"><span class="num">2</span> Preparar o vídeo</div>
+    <div id="drop" class="drop"><b>Arraste o vídeo do conserto aqui</b>ou clique para escolher · MP4 ou MOV, até 50 MB</div>
+    <div class="campo"><label>Legenda</label><textarea id="legenda"></textarea></div>
+    <div class="campo"><label>Quem pode ver</label><select><option>Público</option><option>Amigos</option><option>Somente eu</option></select></div>
+    <div class="passo-titulo" style="margin-top:14px"><span class="num">3</span> Publicar</div>
+    <button id="btn-publicar" class="btn btn-lime" type="button">Publicar no TikTok</button>
+    <p class="nota">Content Posting API · escopo video.publish</p>
+  </section>
+
+  <section id="p3" class="painel escondido">
+    <div class="sucesso">✓ Vídeo publicado na @rebobina.eletronica · ID publish_id_0001</div>
+    <p class="rodape">Métricas sincronizadas · Display API (video.list)</p>
+  </section>
+
+  <button id="replay" class="btn btn-ghost replay" style="border:1px solid var(--line);color:var(--cream);background:transparent" type="button">▶ Rodar de novo</button>
+</main>
+
+<div id="cursor" class="cursor" style="left:-40px;top:-40px"><svg viewBox="0 0 24 24"><path d="M5 2l14 11-6.5 1 3.5 6-2.5 1.2-3.4-6L5 19z" fill="#f4f1e6" stroke="#0e100a" stroke-width="1.2"/></svg></div>
+
+<footer class="wrap"><span>Rebobina · demo</span><span>gravável em tela cheia</span></footer>
+
+<script>
+  const espera = (ms) => new Promise(r => setTimeout(r, ms));
+  const cursor = document.getElementById('cursor');
+  const p1 = document.getElementById('p1'), p2 = document.getElementById('p2'), p3 = document.getElementById('p3');
+  const conectado = document.getElementById('conectado');
+  const drop = document.getElementById('drop');
+  const legenda = document.getElementById('legenda');
+  const caption = 'Console que não ligava: era a porta HDMI. Diagnóstico, troca e teste de 48h. Rebobinou, rodou. 🔧 #consertodeconsole #eletronica';
+
+  const moverPara = async (el, dx = 10, dy = 8) => {
+    const r = el.getBoundingClientRect();
+    cursor.style.left = (r.left + dx) + 'px';
+    cursor.style.top = (r.top + dy) + 'px';
+    await espera(750);
+  };
+  const clicar = async (el) => {
+    await moverPara(el);
+    cursor.classList.add('clique');
+    el.click();
+    await espera(360);
+    cursor.classList.remove('clique');
+  };
+
+  async function rodar() {
+    p1.classList.add('ativo');
+    await espera(800);
+    await clicar(document.getElementById('btn-login'));
+    conectado.classList.remove('escondido');
+    p1.classList.remove('ativo');
+    p2.classList.remove('escondido');
+    p2.classList.add('ativo');
+    await espera(900);
+    await moverPara(drop, drop.offsetWidth / 2, drop.offsetHeight / 2);
+    drop.classList.add('hover');
+    await espera(500);
+    drop.classList.remove('hover');
+    drop.classList.add('tem');
+    drop.innerHTML = '🎬 <b>ps4-hdmi-antes-depois.mp4</b> · 18,4 MB · pronto para publicar';
+    await espera(700);
+    await moverPara(legenda, 40, 20);
+    for (let i = 1; i <= caption.length; i += 3) {
+      legenda.value = caption.slice(0, i);
+      await espera(16);
+    }
+    legenda.value = caption;
+    await espera(500);
+    await clicar(document.getElementById('btn-publicar'));
+    p2.classList.remove('ativo');
+    p3.classList.remove('escondido');
+    p3.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    await espera(2600);
+    p3.classList.add('ativo');
+    cursor.style.left = '-40px'; cursor.style.top = '-40px';
+  }
+
+  document.getElementById('replay').addEventListener('click', () => {
+    location.reload();
+  });
+  rodar();
+</script>
+</body>
+</html>
