@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rebobina · Autorização do TikTok</title>
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:820px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);padding:16px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:15px}
+  .brand svg{width:30px;height:30px}
+  .volta{font-size:13px;color:var(--muted)}
+  main{padding:40px 0 24px}
+  .kicker{color:var(--amber);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+  h1{font-size:clamp(24px,4vw,34px);font-weight:900;letter-spacing:-.5px}
+  .sub{color:var(--muted);margin:10px 0 24px;font-size:14px}
+  .painel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:11px;font-weight:800;font-size:13px;border:none;cursor:pointer;margin:4px 6px 4px 0}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{background:transparent;border:1px solid var(--line);color:var(--cream)}
+  .campo{margin:12px 0}
+  .campo label{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:5px;font-weight:700}
+  .campo input{width:100%;background:#0e100a;border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:10px 12px;font:inherit;font-size:13px}
+  pre{background:#0e100a;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12px;white-space:pre-wrap;word-break:break-all;color:var(--muted);margin-top:12px}
+  .ok{color:var(--lime)}
+  .erro{color:#ff7a5c}
+  .nota{color:var(--muted);font-size:12px;margin-top:8px}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding:18px 24px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg>
+      REBOBINA · ESTÚDIO
+    </a>
+    <a class="volta" href="estudio.html">← estúdio</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kicker">Autorização do TikTok</div>
+  <h1>Callback do Login Kit</h1>
+  <p class="sub">Esta página recebe o código de autorização do TikTok e troca pelo token no servidor local.</p>
+
+  <section class="painel">
+    <div id="status" class="nota">Processando…</div>
+    <pre id="detalhe"></pre>
+  </section>
+
+  <section id="acoes" class="painel" style="display:none">
+    <div class="campo">
+      <label>Caminho do vídeo no seu PC</label>
+      <input id="caminho" type="text" placeholder="C:\Users\Tavimm\Documents\pedro\rebobina\video\conserto.mp4">
+    </div>
+    <button id="btn-usuario" class="btn btn-ghost" type="button">Ver usuário conectado</button>
+    <button id="btn-publicar" class="btn btn-lime" type="button">Publicar vídeo (rascunho privado)</button>
+    <pre id="resultado"></pre>
+    <p class="nota">Requer o servidor local rodando: <code>node servidor.mjs</code> na pasta rebobina/integracao.</p>
+  </section>
+</main>
+
+<footer class="wrap">Rebobina · São Paulo - SP</footer>
+
+<script>
+  const SERVIDOR = 'http://localhost:8787';
+  const params = new URLSearchParams(location.search);
+  const status = document.getElementById('status');
+  const detalhe = document.getElementById('detalhe');
+  const code = params.get('code');
+  const state = params.get('state');
+  const erro = params.get('error') || params.get('error_description');
+  const esperado = sessionStorage.getItem('tiktok_state');
+
+  const mostrar = (el, texto, classe) => { el.textContent = texto; if (classe) el.className = classe; };
+
+  async function principal() {
+    if (erro) return mostrar(status, 'TikTok recusou a autorização: ' + erro, 'erro');
+    if (!code) return mostrar(status, 'Nenhum código recebido. Abra estudio.html e clique em "Entrar com o TikTok".', 'nota');
+    if (!esperado || state !== esperado) return mostrar(status, 'Falha de segurança: state não confere (abriu o callback direto?). Reinicie em estudio.html.', 'erro');
+    mostrar(status, 'Código recebido. Trocando pelo token no servidor local…', 'nota');
+    try {
+      const r = await fetch(SERVIDOR + '/oauth/callback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ code, redirectUri: location.origin + '/estudio-callback.html' })
+      });
+      const dados = await r.json();
+      if (!r.ok) {
+        mostrar(status, 'O servidor respondeu com erro (veja abaixo).', 'erro');
+        detalhe.textContent = JSON.stringify(dados, null, 2);
+        return;
+      }
+      sessionStorage.setItem('tiktok_sessao', dados.sessao);
+      mostrar(status, '✓ Autorizado! Sessão criada no servidor local.', 'ok');
+      detalhe.textContent = JSON.stringify({ sessao: dados.sessao, escopo: dados.escopo }, null, 2);
+      document.getElementById('acoes').style.display = 'block';
+    } catch (e) {
+      mostrar(status, 'Não consegui falar com o servidor local (http://localhost:8787). Ele está rodando?', 'erro');
+      detalhe.textContent = String(e);
+    }
+  }
+
+  document.getElementById('btn-usuario').addEventListener('click', async () => {
+    const sessao = sessionStorage.getItem('tiktok_sessao');
+    const r = await fetch(SERVIDOR + '/usuario?sessao=' + encodeURIComponent(sessao));
+    document.getElementById('resultado').textContent = JSON.stringify(await r.json(), null, 2);
+  });
+
+  document.getElementById('btn-publicar').addEventListener('click', async () => {
+    const sessao = sessionStorage.getItem('tiktok_sessao');
+    const caminho = document.getElementById('caminho').value.trim();
+    const r = await fetch(SERVIDOR + '/publicar', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sessao, caminho, titulo: 'Conserto da Rebobina' })
+    });
+    document.getElementById('resultado').textContent = JSON.stringify(await r.json(), null, 2);
+  });
+
+  principal();
+</script>
+</body>
+</html>

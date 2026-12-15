@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rebobina · Estúdio de conteúdo</title>
-<meta name="description" content="Estúdio interno da Rebobina para publicar vídeos de consertos no TikTok.">
 <link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
 <style>
   :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
@@ -29,17 +28,12 @@
   .btn-lime{background:var(--lime);color:#0e100a}
   .btn-ghost{background:transparent;border:1px solid var(--line);color:var(--cream)}
   .nota{color:var(--muted);font-size:12px;margin-top:10px}
-  .conectado{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:14px}
-  .dot{width:9px;height:9px;border-radius:50%;background:var(--lime)}
-  .campo{margin-bottom:14px}
-  .campo label{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;font-weight:700}
-  .campo input[type=text], .campo textarea, .campo select{width:100%;background:#0e100a;border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:11px 13px;font:inherit;font-size:14px}
-  .campo textarea{min-height:70px;resize:vertical}
-  .drop{border:2px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--muted);font-size:13px;margin-bottom:14px}
-  .drop b{color:var(--cream);display:block;font-size:14px}
-  .escondido{display:none}
-  .sucesso{border:1px solid rgba(183,255,42,.4);background:rgba(183,255,42,.06);border-radius:12px;padding:16px;color:var(--lime);font-weight:700;font-size:14px}
-  .rodape{color:var(--muted);font-size:12px;margin-top:8px}
+  .aviso{border:1px dashed var(--line);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:13px;margin-top:14px}
+  .aviso b{color:var(--cream)}
+  code{background:#0e100a;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:12px}
+  .estado{margin-top:12px;font-size:14px}
+  .ok{color:var(--lime)}
+  .erro{color:#ff7a5c}
   footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 24px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 </style>
 </head>
@@ -57,47 +51,41 @@
 <main class="wrap">
   <div class="kicker">Ferramenta interna</div>
   <h1>Estúdio de conteúdo</h1>
-  <p class="sub">Esta ferramenta publica os vídeos de conserto da Rebobina na nossa própria conta do TikTok (@rebobina.eletronica). Uso exclusivo da oficina - não é aberta ao público.</p>
+  <p class="sub">Integração real com o TikTok (Login Kit + Content Posting API) para publicar os vídeos de conserto na nossa conta @rebobina.eletronica. Uso exclusivo da oficina.</p>
 
   <section class="painel">
     <div class="passo-titulo"><span class="num">1</span> Conectar com o TikTok</div>
-    <button id="btn-login" class="btn btn-tiktok" type="button">♪ Entrar com o TikTok</button>
-    <div id="conectado" class="conectado escondido"><span class="dot"></span> Conectado como @rebobina.eletronica</div>
-    <p class="nota">Login Kit · escopo user.info.basic</p>
+    <a id="btn-login" class="btn btn-tiktok" href="#">♪ Entrar com o TikTok</a>
+    <div id="estado" class="estado"></div>
+    <p class="nota">Login Kit · escopo user.info.basic + video.publish · redirect: <code id="redirect"></code></p>
+    <div class="aviso"><b>Antes de funcionar:</b> o redirect acima precisa estar cadastrado no console do TikTok Developers (Login Kit → Redirect URI) e o servidor local <code>node servidor.mjs</code> precisa estar rodando. Instruções em <code>rebobina/integracao/README.md</code>.</div>
   </section>
 
-  <section id="form-area" class="painel escondido">
-    <div class="passo-titulo"><span class="num">2</span> Preparar o vídeo</div>
-    <div class="drop"><b>Arraste o vídeo do conserto aqui</b>ou clique para escolher · MP4 ou MOV, até 50 MB</div>
-    <div class="campo"><label>Legenda</label><textarea id="legenda">Console que não ligava: era a porta HDMI. Diagnóstico, troca e teste de 48h. Rebobinou, rodou. 🔧 #consertodeconsole #eletronica</textarea></div>
-    <div class="campo"><label>Quem pode ver</label><select><option>Público</option><option>Amigos</option><option>Somente eu</option></select></div>
-    <div class="passo-titulo" style="margin-top:18px"><span class="num">3</span> Publicar</div>
-    <button id="btn-publicar" class="btn btn-lime" type="button">Publicar no TikTok</button>
-    <p class="nota">Content Posting API · escopo video.publish</p>
-  </section>
-
-  <section id="resultado" class="painel escondido">
-    <div class="sucesso">✓ Vídeo publicado na @rebobina.eletronica · ID publish_id_0001</div>
-    <p class="rodape">Última sincronização de métricas: agora · Display API (video.list)</p>
+  <section class="painel">
+    <div class="passo-titulo"><span class="num">2</span> Depois de autorizar</div>
+    <p style="color:var(--muted);font-size:14px">O TikTok devolve para <a href="estudio-callback.html" style="color:var(--lime);font-weight:700">estudio-callback.html</a>, onde você vê o usuário conectado e publica o vídeo.</p>
   </section>
 </main>
 
-<footer class="wrap">
-  <span>Rebobina · Estúdio interno</span>
-  <span>São Paulo - SP</span>
-</footer>
+<footer class="wrap"><span>Rebobina · Estúdio interno</span><span>São Paulo - SP</span></footer>
+
 <script>
-  const logado = document.getElementById('conectado');
-  const form = document.getElementById('form-area');
-  const res = document.getElementById('resultado');
-  document.getElementById('btn-login').addEventListener('click', () => {
-    logado.classList.remove('escondido');
-    form.classList.remove('escondido');
-  });
-  document.getElementById('btn-publicar').addEventListener('click', () => {
-    res.classList.remove('escondido');
-    res.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  });
+  const CLIENT_KEY = 'awmk9t6hr57vgqlk';
+  const ESCOPO = 'user.info.basic,video.publish';
+  const REDIRECT = location.origin + '/estudio-callback.html';
+  document.getElementById('redirect').textContent = REDIRECT;
+  const estado = crypto.randomUUID();
+  sessionStorage.setItem('tiktok_state', estado);
+  const url = 'https://www.tiktok.com/v2/auth/authorize/?client_key=' + CLIENT_KEY +
+    '&scope=' + encodeURIComponent(ESCOPO) +
+    '&response_type=code' +
+    '&redirect_uri=' + encodeURIComponent(REDIRECT) +
+    '&state=' + encodeURIComponent(estado);
+  document.getElementById('btn-login').href = url;
+  const anterior = sessionStorage.getItem('tiktok_sessao');
+  if (anterior) {
+    document.getElementById('estado').innerHTML = '<span class="ok">✓ Última autorização: sessão ' + anterior.slice(0, 8) + '…</span> - continue em <a href="estudio-callback.html" style="color:var(--lime)">estudio-callback.html</a>';
+  }
 </script>
 </body>
 </html>
