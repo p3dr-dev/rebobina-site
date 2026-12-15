@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rebobina · Estúdio de conteúdo</title>
+<meta name="description" content="Estúdio interno da Rebobina para publicar vídeos de consertos no TikTok.">
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);padding:16px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:15px}
+  .brand svg{width:30px;height:30px}
+  .volta{font-size:13px;color:var(--muted)}
+  main{padding:40px 0 24px}
+  .kicker{color:var(--amber);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+  h1{font-size:clamp(26px,4vw,38px);font-weight:900;letter-spacing:-.5px}
+  .sub{color:var(--muted);margin:10px 0 26px;font-size:15px}
+  .painel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px}
+  .passo-titulo{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:14px}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9px;background:var(--lime);color:#0e100a;font-weight:900;font-size:14px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:12px;font-weight:800;font-size:14px;border:none;cursor:pointer}
+  .btn-tiktok{background:#000;color:#fff;border:1px solid #444}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{background:transparent;border:1px solid var(--line);color:var(--cream)}
+  .nota{color:var(--muted);font-size:12px;margin-top:10px}
+  .conectado{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:14px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--lime)}
+  .campo{margin-bottom:14px}
+  .campo label{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px;font-weight:700}
+  .campo input[type=text], .campo textarea, .campo select{width:100%;background:#0e100a;border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:11px 13px;font:inherit;font-size:14px}
+  .campo textarea{min-height:70px;resize:vertical}
+  .drop{border:2px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--muted);font-size:13px;margin-bottom:14px}
+  .drop b{color:var(--cream);display:block;font-size:14px}
+  .escondido{display:none}
+  .sucesso{border:1px solid rgba(183,255,42,.4);background:rgba(183,255,42,.06);border-radius:12px;padding:16px;color:var(--lime);font-weight:700;font-size:14px}
+  .rodape{color:var(--muted);font-size:12px;margin-top:8px}
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 24px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg>
+      REBOBINA · ESTÚDIO
+    </a>
+    <a class="volta" href="index.html">← voltar ao site</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kicker">Ferramenta interna</div>
+  <h1>Estúdio de conteúdo</h1>
+  <p class="sub">Esta ferramenta publica os vídeos de conserto da Rebobina na nossa própria conta do TikTok (@rebobina.eletronica). Uso exclusivo da oficina - não é aberta ao público.</p>
+
+  <section class="painel">
+    <div class="passo-titulo"><span class="num">1</span> Conectar com o TikTok</div>
+    <button id="btn-login" class="btn btn-tiktok" type="button">♪ Entrar com o TikTok</button>
+    <div id="conectado" class="conectado escondido"><span class="dot"></span> Conectado como @rebobina.eletronica</div>
+    <p class="nota">Login Kit · escopo user.info.basic</p>
+  </section>
+
+  <section id="form-area" class="painel escondido">
+    <div class="passo-titulo"><span class="num">2</span> Preparar o vídeo</div>
+    <div class="drop"><b>Arraste o vídeo do conserto aqui</b>ou clique para escolher · MP4 ou MOV, até 50 MB</div>
+    <div class="campo"><label>Legenda</label><textarea id="legenda">Console que não ligava: era a porta HDMI. Diagnóstico, troca e teste de 48h. Rebobinou, rodou. 🔧 #consertodeconsole #eletronica</textarea></div>
+    <div class="campo"><label>Quem pode ver</label><select><option>Público</option><option>Amigos</option><option>Somente eu</option></select></div>
+    <div class="passo-titulo" style="margin-top:18px"><span class="num">3</span> Publicar</div>
+    <button id="btn-publicar" class="btn btn-lime" type="button">Publicar no TikTok</button>
+    <p class="nota">Content Posting API · escopo video.publish</p>
+  </section>
+
+  <section id="resultado" class="painel escondido">
+    <div class="sucesso">✓ Vídeo publicado na @rebobina.eletronica · ID publish_id_0001</div>
+    <p class="rodape">Última sincronização de métricas: agora · Display API (video.list)</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Rebobina · Estúdio interno</span>
+  <span>São Paulo - SP</span>
+</footer>
+<script>
+  const logado = document.getElementById('conectado');
+  const form = document.getElementById('form-area');
+  const res = document.getElementById('resultado');
+  document.getElementById('btn-login').addEventListener('click', () => {
+    logado.classList.remove('escondido');
+    form.classList.remove('escondido');
+  });
+  document.getElementById('btn-publicar').addEventListener('click', () => {
+    res.classList.remove('escondido');
+    res.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+</body>
+</html>
