@@ -1,0 +1,24 @@
+{
+  "name": "Rebobina - conserto e restauração de eletrônicos",
+  "short_name": "Rebobina",
+  "description": "Bancada de manutenção, restauração e modding de eletrônicos em São Paulo.",
+  "start_url": "/rebobina-site/",
+  "scope": "/rebobina-site/",
+  "display": "standalone",
+  "background_color": "#0e100a",
+  "theme_color": "#0e100a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "app-icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-rebobina.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
