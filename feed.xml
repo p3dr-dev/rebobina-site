@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Rebobina - Guias da bancada</title>
+  <link>https://p3dr-dev.github.io/rebobina-site/guias.html</link>
+  <description>Guias práticos de conserto de consoles, celulares, notebooks, áudio vintage e placas - por Rebobina, Herculândia (SP).</description>
+  <language>pt-BR</language>
+  <lastBuildDate>Mon, 21 Dec 2026 12:46:34 GMT</lastBuildDate>
+  <item>
+    <title>Console não liga?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-console-nao-liga.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-console-nao-liga.html</guid>
+    <category>Consoles e games</category>
+    <description>7 testes antes de pagar pelo conserto.</description>
+  </item>
+  <item>
+    <title>Console esquentando ou desligando</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-console-superaquecendo.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-console-superaquecendo.html</guid>
+    <category>Consoles e games</category>
+    <description>O que fazer em casa, o que nunca fazer e quando é bancada.</description>
+  </item>
+  <item>
+    <title>HDMI do console quebrou?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-hdmi-console.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-hdmi-console.html</guid>
+    <category>Consoles e games</category>
+    <description>Por que a porta quebra, como testar e o que muda o preço.</description>
+  </item>
+  <item>
+    <title>Quanto custa consertar videogame</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-videogame.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-videogame.html</guid>
+    <category>Consoles e games</category>
+    <description>Tabela por defeito e o que faz o valor subir.</description>
+  </item>
+  <item>
+    <title>Joy-Con com drift</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-drift-joycon.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-drift-joycon.html</guid>
+    <category>Consoles e games</category>
+    <description>Por que acontece, paliativos e o reparo definitivo.</description>
+  </item>
+  <item>
+    <title>Controle não conecta</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-controle-nao-conecta.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-controle-nao-conecta.html</guid>
+    <category>Consoles e games</category>
+    <description>Bateria, cabo com dados, pareamento e quando é o console.</description>
+  </item>
+  <item>
+    <title>Controle: consertar ou comprar?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-consertar-controle.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-consertar-controle.html</guid>
+    <category>Consoles e games</category>
+    <description>Drift, botão morto, bateria e a conta novo x conserto.</description>
+  </item>
+  <item>
+    <title>Videogame não lê disco</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html</guid>
+    <category>Consoles e games</category>
+    <description>O teste honesto, sintomas e quando é o leitor.</description>
+  </item>
+  <item>
+    <title>Console não conecta no Wi-Fi</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-console-nao-conecta-wifi.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-console-nao-conecta-wifi.html</guid>
+    <category>Consoles e games</category>
+    <description>Rede, 5 GHz, DNS e quando é o módulo do console.</description>
+  </item>
+  <item>
+    <title>PS4 barulhento: pasta térmica</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-pasta-termica-ps4.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-pasta-termica-ps4.html</guid>
+    <category>Consoles e games</category>
+    <description>Quando a pasta seca é o problema e quando não é calor.</description>
+  </item>
+  <item>
+    <title>Manutenção preventiva</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-manutencao-preventiva-console.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-manutencao-preventiva-console.html</guid>
+    <category>Consoles e games</category>
+    <description>Quando limpar, o que fazer em casa e o que nunca fazer.</description>
+  </item>
+  <item>
+    <title>Console usado: checklist</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-comprar-console-usado.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-comprar-console-usado.html</guid>
+    <category>Consoles e games</category>
+    <description>O que testar na hora e a conta usado + conserto.</description>
+  </item>
+  <item>
+    <title>Celular caiu na água</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-celular-molhou-agua.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-celular-molhou-agua.html</guid>
+    <category>Celular e notebook</category>
+    <description>O que fazer nas primeiras horas e o que nunca fazer.</description>
+  </item>
+  <item>
+    <title>Bateria viciada ou inchada</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-bateria-celular.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-bateria-celular.html</guid>
+    <category>Celular e notebook</category>
+    <description>Quando trocar, por que inchada é risco e mitos.</description>
+  </item>
+  <item>
+    <title>Tela: trocar ou trocar de celular?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-tela-celular.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-tela-celular.html</guid>
+    <category>Celular e notebook</category>
+    <description>A conta que decide e o que fazer antes.</description>
+  </item>
+  <item>
+    <title>Celular não carrega</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-celular-nao-carrega.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-celular-nao-carrega.html</guid>
+    <category>Celular e notebook</category>
+    <description>Cabo, tomada, sujeira ou conector: como descobrir.</description>
+  </item>
+  <item>
+    <title>Quanto custa consertar celular</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-celular.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-celular.html</guid>
+    <category>Celular e notebook</category>
+    <description>Mão de obra x peça e por que varia tanto.</description>
+  </item>
+  <item>
+    <title>Notebook não liga</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-notebook-nao-liga.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-notebook-nao-liga.html</guid>
+    <category>Celular e notebook</category>
+    <description>5 testes antes de pagar conserto.</description>
+  </item>
+  <item>
+    <title>Quanto custa consertar notebook</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-notebook.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-quanto-custa-consertar-notebook.html</guid>
+    <category>Celular e notebook</category>
+    <description>Limpeza, conector, tela e diagnóstico.</description>
+  </item>
+  <item>
+    <title>Por que aparelho antigo para</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-capacitor-estraga.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-capacitor-estraga.html</guid>
+    <category>Áudio, placas e dados</category>
+    <description>Capacitores: zumbido, recap e quando vale.</description>
+  </item>
+  <item>
+    <title>Receiver antigo vale restaurar?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-audio-vintage-receiver.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-audio-vintage-receiver.html</guid>
+    <category>Áudio, placas e dados</category>
+    <description>O que falha, o que o recap resolve e a decisão.</description>
+  </item>
+  <item>
+    <title>Recuperação de dados</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-recuperacao-de-dados.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-recuperacao-de-dados.html</guid>
+    <category>Áudio, placas e dados</category>
+    <description>O que dá e o que não dá - e por que parar de usar já.</description>
+  </item>
+  <item>
+    <title>Segurança na bancada</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-seguranca-eletronica.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-seguranca-eletronica.html</guid>
+    <category>Áudio, placas e dados</category>
+    <description>Capacitor, solda, bateria inchada e fumaça.</description>
+  </item>
+  <item>
+    <title>Ferramentas para começar</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-ferramentas-iniciante.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-ferramentas-iniciante.html</guid>
+    <category>Bancada e aprendizado</category>
+    <description>O kit mínimo e a ordem certa de compra.</description>
+  </item>
+  <item>
+    <title>Montar bancada em casa</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-montar-bancada.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-montar-bancada.html</guid>
+    <category>Bancada e aprendizado</category>
+    <description>Mesa, luz, ESD, organização e segurança.</description>
+  </item>
+  <item>
+    <title>Como enviar para conserto</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-como-enviar-para-conserto.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-como-enviar-para-conserto.html</guid>
+    <category>Bancada e aprendizado</category>
+    <description>Embalagem, backup, bilhete e seguro.</description>
+  </item>
+  <item>
+    <title>É hardware ou sistema?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-hardware-ou-sistema.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-hardware-ou-sistema.html</guid>
+    <category>Bancada e aprendizado</category>
+    <description>Como separar antes de pagar conserto.</description>
+  </item>
+  <item>
+    <title>Vale a pena consertar?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-vale-a-pena-consertar.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-vale-a-pena-consertar.html</guid>
+    <category>Decisão: consertar, vender ou comprar</category>
+    <description>A regra dos 50%, explicada.</description>
+  </item>
+  <item>
+    <title>Vender quebrado ou consertar?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-vender-aparelho-com-defeito.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-vender-aparelho-com-defeito.html</guid>
+    <category>Decisão: consertar, vender ou comprar</category>
+    <description>A conta em 3 linhas e como vender honesto.</description>
+  </item>
+  <item>
+    <title>Escolher assistência técnica</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-escolher-assistencia-tecnica.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-escolher-assistencia-tecnica.html</guid>
+    <category>Decisão: consertar, vender ou comprar</category>
+    <description>As perguntas certas e as bandeiras vermelhas.</description>
+  </item>
+  <item>
+    <title>Lote de sucata vale a pena?</title>
+    <link>https://p3dr-dev.github.io/rebobina-site/guia-comprar-lote-sucata.html</link>
+    <guid>https://p3dr-dev.github.io/rebobina-site/guia-comprar-lote-sucata.html</guid>
+    <category>Decisão: consertar, vender ou comprar</category>
+    <description>Onde achar, quanto pagar e como triar.</description>
+  </item>
+</channel>
+</rss>
