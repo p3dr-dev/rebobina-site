@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Videogame não lê disco: causas e conserto · Rebobina</title>
+<meta name="description" content="Console não reconhece o disco, faz barulho ou não puxa? Veja o que testar em casa, o que não fazer e quando o leitor precisa de bancada.">
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<link rel="apple-touch-icon" href="app-icon-1024.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html">
+<meta name="theme-color" content="#0e100a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rebobina">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Videogame não lê disco: causas e conserto · Rebobina">
+<meta property="og:description" content="Console não reconhece o disco, faz barulho ou não puxa? Veja o que testar em casa, o que não fazer e quando o leitor precisa de bancada.">
+<meta property="og:url" content="https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html">
+<meta property="og:image" content="https://p3dr-dev.github.io/rebobina-site/app-icon-1024.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Videogame não lê disco: causas e conserto · Rebobina">
+<meta name="twitter:description" content="Console não reconhece o disco, faz barulho ou não puxa? Veja o que testar em casa, o que não fazer e quando o leitor precisa de bancada.">
+<meta name="twitter:image" content="https://p3dr-dev.github.io/rebobina-site/app-icon-1024.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Videogame não lê disco: causas e conserto","description":"Console não reconhece o disco, faz barulho ou não puxa? Veja o que testar em casa, o que não fazer e quando o leitor precisa de bancada.","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Rebobina","url":"https://p3dr-dev.github.io/rebobina-site/"},"publisher":{"@type":"Organization","name":"Rebobina","logo":{"@type":"ImageObject","url":"https://p3dr-dev.github.io/rebobina-site/logo-rebobina.svg"}},"mainEntityOfPage":"https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html","image":"https://p3dr-dev.github.io/rebobina-site/app-icon-1024.jpg","datePublished":"2026-12-20","dateModified":"2026-12-20"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://p3dr-dev.github.io/rebobina-site/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://p3dr-dev.github.io/rebobina-site/guias.html"},{"@type":"ListItem","position":3,"name":"Não lê disco","item":"https://p3dr-dev.github.io/rebobina-site/guia-videogame-nao-le-disco.html"}]}</script>
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,16,10,.85);backdrop-filter:blur(10px);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px}
+  .brand svg{width:34px;height:34px}
+  nav.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  nav.links a:hover{color:var(--cream)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:15px}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  main{padding:56px 0 24px}
+  .kicker{color:var(--amber);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.1;font-weight:900;letter-spacing:-1px}
+  h1 span{color:var(--lime)}
+  .sub{color:var(--muted);font-size:18px;margin:16px 0 30px;max-width:680px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 24px;color:var(--muted);font-size:13px}
+  footer .cols{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a:hover{color:var(--cream)}
+  @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}nav.links{display:none}}
+
+  article{max-width:760px}
+  article h2{font-size:26px;margin:38px 0 12px;font-weight:900}
+  article h3{font-size:19px;margin:26px 0 8px}
+  article p{margin:12px 0;color:#d9dccd}
+  article ul,article ol{margin:12px 0 12px 22px;color:#d9dccd}
+  article li{margin:6px 0}
+  article a{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+  article strong{color:var(--cream)}
+  .aviso{border-left:3px solid var(--amber);background:rgba(255,181,42,.06);padding:14px 16px;border-radius:0 10px 10px 0;margin:18px 0;font-size:15px}
+  .cta-box{background:var(--panel);border:1px solid var(--lime);border-radius:16px;padding:22px;margin:30px 0}
+  .rel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  .rel a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}
+  .rel b{color:var(--lime)}
+  @media(max-width:640px){.rel{grid-template-columns:1fr}}
+
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+  summary{cursor:pointer;font-weight:700}
+  details p{color:var(--muted);font-size:14px;margin-top:8px}
+  .preco-linha{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .preco-linha:last-child{border-bottom:none}
+  .preco-linha b{color:var(--lime);white-space:nowrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg> REBOBINA</a>
+    <nav class="links">
+      <a href="index.html">Início</a>
+      <a href="index.html#servicos">Serviços</a>
+      <a href="precos.html">Preços</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="loja.html">Loja</a>
+      <a href="guias.html">Guias</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+    <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20o%20site%20da%20Rebobina%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+<main class="wrap">
+  <p style="font-size:13px;color:var(--muted);margin-bottom:18px"><a href="index.html">Início</a> / <a href="guias.html">Guias</a> / Não lê disco</p>
+  <div class="kicker">Guia da bancada</div>
+  <h1>Videogame <span>não lê disco?</span></h1>
+  <p class="sub">Discos limpos, barulho de engrenagem, jogo não aparece: nem todo defeito de leitor é leitor - e nem todo leitor é descartável.</p>
+  <article>
+    <h2>Primeiro, o teste honesto</h2>
+    <ol>
+      <li>O disco está limpo, sem riscos profundos e do lado certo?</li>
+      <li>Outro disco funciona no mesmo console?</li>
+      <li>O disco funciona em outro console?</li>
+      <li>O jogo digital do mesmo título roda sem problema?</li>
+    </ol>
+    <p>Se outro disco funciona, pode ser o disco. Se nenhum funciona, é o leitor. Se o console já não navega bem nem em menus, pode ser HD/sistema - outra história.</p>
+
+    <h2>Sintomas e causas</h2>
+    <ul>
+      <li><strong>Não puxa o disco</strong>: mecanismo ou esteira;</li>
+      <li><strong>Puxa, gira e volta</strong>: lente suja ou laser cansado;</li>
+      <li><strong>Barulho de moedor</strong>: engrenagem ou disco mal encaixado;</li>
+      <li><strong>Reconhece e não abre o jogo</strong>: lente fraca ou firmware (menos comum).</li>
+    </ul>
+
+    <h2>O que NÃO fazer</h2>
+    <div class="aviso"><strong>Soprar dentro do leitor</strong> empurra poeira para a lente. <strong>Forçar o disco</strong> quase sempre dobra o mecanismo. E não use "limpa lente" líquido genérico - o produto errado mancha a lente de vez.</div>
+
+    <h2>O que a bancada faz</h2>
+    <ol>
+      <li>Abre o console e limpa o leitor do jeito certo;</li>
+      <li>Testa com vários discos (original, gravado, Blu-ray);</li>
+      <li>Troca lente/leitor completo quando é o caso;</li>
+      <li>Testa antes de entregar - não entrega no "achismo".</li>
+    </ol>
+
+    <h2>Preços de referência</h2>
+    <div class="card" style="margin:14px 0"><div class="preco-linha"><span>Leitor de disco</span><b>R$ 180</b></div><div class="preco-linha"><span>Diagnóstico (abatido se aprovar o conserto)</span><b>R$ 80</b></div></div>
+    <p style="font-size:13px;color:var(--muted)">Peça à parte quando é troca de lente ou mecanismo - sempre mostrada antes.</p>
+
+    <h2>Enquanto isso</h2>
+    <p>Se o jogo existe em versão digital, dá para jogar sem o leitor. Mas console com leitor morto perde valor na revenda - consertar costuma valer mais do que ignorar.</p>
+    <div class="cta-box">
+      <h2 style="margin-top:0;font-size:20px">Leitor não lê?</h2>
+      <p style="margin-top:6px">Manda modelo e o comportamento no WhatsApp (não puxa, não gira, não reconhece...) - já te digo a faixa.</p>
+      <div class="cta">
+        <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi!%20Meu%20videogame%20n%C3%A3o%20est%C3%A1%20lendo%20disco.%20Modelo%3A%20" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="orcamento.html">Montar orçamento</a>
+      </div>
+    </div>
+    <h2>Leia também</h2>
+    <div class="rel">
+      <a href="servico-console.html"><b>Serviço de conserto de console</b></a>
+      <a href="conserto-ps5.html"><b>Conserto de PS5</b></a>
+      <a href="guia-quanto-custa-consertar-videogame.html"><b>Quanto custa consertar</b></a>
+      <a href="precos.html"><b>Tabela de preços</b></a>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap cols">
+    <span>© Rebobina · Herculândia - SP</span>
+    <span><a href="orcamento.html">Orçamento</a> · <a href="guias.html">Guias</a> · <a href="precos.html">Preços</a> · <a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></span>
+    <span>Conserta · Restaura · Turbina</span>
+  </div>
+</footer>
+</body>
+</html>
