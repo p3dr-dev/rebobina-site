@@ -5,3 +5,4 @@ Disallow: /estudio-callback.html
 Disallow: /estudio-demo.html
 
 Sitemap: https://p3dr-dev.github.io/rebobina-site/sitemap.xml
+Sitemap: https://p3dr-dev.github.io/rebobina-site/sitemap-completo.xml
