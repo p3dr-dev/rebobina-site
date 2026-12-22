@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico de defeito: o que pode ser? · Rebobina</title>
+<meta name="description" content="Escolha o aparelho e o sintoma e veja a provável causa, o que testar em casa e a faixa de preço do conserto - console, celular, notebook, áudio vintage e placas.">
+<link rel="icon" type="image/svg+xml" href="logo-rebobina.svg">
+<link rel="apple-touch-icon" href="app-icon-1024.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://p3dr-dev.github.io/rebobina-site/diagnostico.html">
+<meta name="theme-color" content="#0e100a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rebobina">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Diagnóstico de defeito: o que pode ser? · Rebobina">
+<meta property="og:description" content="Escolha o aparelho e o sintoma: provável causa, testes em casa e faixa de preço.">
+<meta property="og:url" content="https://p3dr-dev.github.io/rebobina-site/diagnostico.html">
+<meta property="og:image" content="https://p3dr-dev.github.io/rebobina-site/app-icon-1024.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Diagnóstico Rebobina","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://p3dr-dev.github.io/rebobina-site/diagnostico.html","description":"Triage de defeitos de eletrônicos com faixa de preço de referência.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"provider":{"@id":"https://p3dr-dev.github.io/rebobina-site/#negocio"}}</script>
+<style>
+  :root{--bg:#0e100a;--panel:#151a0e;--line:#2a3318;--lime:#b7ff2a;--amber:#ffb52a;--cream:#f4f1e6;--muted:#a7ad98}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(14,16,10,.85);backdrop-filter:blur(10px);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px}
+  .brand svg{width:34px;height:34px}
+  nav.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  nav.links a:hover{color:var(--cream)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:15px}
+  .btn-lime{background:var(--lime);color:#0e100a}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  main{padding:56px 0 24px}
+  .kicker{color:var(--amber);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.1;font-weight:900;letter-spacing:-1px}
+  h1 span{color:var(--lime)}
+  .sub{color:var(--muted);font-size:18px;margin:16px 0 30px;max-width:680px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 24px;color:var(--muted);font-size:13px}
+  footer .cols{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a:hover{color:var(--cream)}
+  @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}nav.links{display:none}}
+h2.secao{font-size:clamp(20px,3vw,26px);font-weight:900;margin:42px 0 16px}
+  .campo{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;font-size:14px;font-weight:700}
+  .campo select{padding:12px;border-radius:10px;border:1px solid var(--line);background:#0e100a;color:var(--cream);font-size:15px;font-family:inherit}
+  .res h2{font-size:20px;margin-bottom:6px}
+  .res ul{margin:8px 0 8px 20px;color:var(--muted);font-size:14px}
+  .res li{margin:4px 0}
+  .res .ref{color:var(--amber);font-size:14px;margin-top:10px}
+  .res .aviso{font-size:12px;color:var(--muted);margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><polyline points="42,20 22,50 42,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="72,20 52,50 72,80" fill="none" stroke="#b7ff2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 50 H88 V28" fill="none" stroke="#b7ff2a" stroke-width="4" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="#ffb52a"/></svg> REBOBINA</a>
+    <nav class="links">
+      <a href="index.html">Início</a>
+      <a href="index.html#servicos">Serviços</a>
+      <a href="precos.html">Preços</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="loja.html">Loja</a>
+      <a href="guias.html">Guias</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+    <a class="btn btn-lime" href="https://wa.me/5511983448269?text=Oi%21%20Vi%20o%20site%20da%20Rebobina%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="kicker">Diagnóstico guiado</div>
+  <h1>O que está acontecendo <span>com o seu aparelho?</span></h1>
+  <p class="sub">Escolha o aparelho e o sintoma: te digo a provável causa, o que testar em casa, a faixa de preço e o guia certo. Sem cadastro e sem conversa fiada.</p>
+
+  <div class="card" style="max-width:760px">
+    <div class="campo">
+      <label for="tipo">Tipo de aparelho</label>
+      <select id="tipo"></select>
+    </div>
+    <div class="campo">
+      <label for="sintoma">Sintoma</label>
+      <select id="sintoma"></select>
+    </div>
+    <div id="resultado" class="res" aria-live="polite"></div>
+  </div>
+
+  <p style="margin-top:18px;font-size:13px;color:var(--muted)">Prefere ir direto? <a href="orcamento.html" style="color:var(--lime);font-weight:700">Monte o orçamento</a> ou <a href="precos.html" style="color:var(--lime);font-weight:700">veja a tabela de preços</a>.</p>
+</main>
+<footer>
+  <div class="wrap cols">
+    <span>© Rebobina · Herculândia - SP</span>
+    <span><a href="orcamento.html">Orçamento</a> · <a href="guias.html">Guias</a> · <a href="precos.html">Preços</a> · <a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></span>
+    <span>Conserta · Restaura · Turbina</span>
+  </div>
+</footer>
+<script>
+var WA = "https://wa.me/5511983448269";
+var DADOS = {
+  console: { rotulo: "Console / videogame", casos: [
+    { t: "Não liga (nada acende)", causa: "Fonte, cabo ou curto na placa", casa: ["Teste a tomada e outro cabo de força", "Deixe esfriar 30 minutos e tente de novo", "Se o LED acender, teste outro cabo HDMI e outra TV"], preco: "Não liga/fonte: R$ 220+ · Diagnóstico: R$ 80", guia: ["guia-console-nao-liga.html", "Console não liga? 7 testes"], servico: ["servico-console.html", "Conserto de console"] },
+    { t: "Liga mas não dá imagem", causa: "Porta HDMI (ou cabo/TV)", casa: ["Troque o cabo HDMI e a entrada da TV", "Olhe os pinos da porta com uma lanterna"], preco: "HDMI: R$ 250+", guia: ["guia-hdmi-console.html", "HDMI do console quebrou"], servico: ["servico-console.html", "Conserto de console"] },
+    { t: "Desliga sozinho ou ventoinha gritando", causa: "Superaquecimento (poeira, pasta seca, ventoinha)", casa: ["Tire de móvel fechado e deixe respirar", "Não cubra as saídas de ar"], preco: "Limpeza + pasta: R$ 180", guia: ["guia-console-superaquecendo.html", "Console superaquecendo"], servico: ["servico-console.html", "Conserto de console"] },
+    { t: "Não lê disco", causa: "Leitor ou lente", casa: ["Teste outro disco", "Confira se o disco está limpo e sem riscos"], preco: "Leitor: R$ 180", guia: ["guia-videogame-nao-le-disco.html", "Videogame não lê disco"], servico: ["servico-console.html", "Conserto de console"] },
+    { t: "Controle com drift ou não conecta", causa: "Analógico desgastado ou pareamento", casa: ["Calibre o controle no menu do console", "Teste com cabo com dados"], preco: "Joy-Con (par): R$ 90", guia: ["guia-drift-joycon.html", "Drift de Joy-Con"], servico: ["servico-console.html", "Conserto de console"] }
+  ]},
+  celular: { rotulo: "Celular / tablet", casos: [
+    { t: "Tela quebrada, manchas ou sem touch", causa: "Display danificado", casa: ["Faça backup se ainda der", "Teste o touch nos cantos"], preco: "Mão de obra: R$ 270 + peça", guia: ["guia-tela-celular.html", "Tela de celular"], servico: ["servico-celular.html", "Conserto de celular"] },
+    { t: "Não carrega ou carrega torto", causa: "Conector, cabo ou fonte", casa: ["Teste outro cabo e fonte", "Limpe o conector com palito (nunca metal)", "Teste carregamento sem fio"], preco: "Conector: R$ 150", guia: ["guia-celular-nao-carrega.html", "Celular não carrega"], servico: ["servico-celular.html", "Conserto de celular"] },
+    { t: "Bateria descarrega rápido", causa: "Bateria desgastada", casa: ["Veja a saúde da bateria nas configurações", "Feche apps em segundo plano"], preco: "Bateria: R$ 150", guia: ["guia-bateria-celular.html", "Bateria de celular"], servico: ["servico-celular.html", "Conserto de celular"] },
+    { t: "Molhou / caiu na água", causa: "Oxidação", casa: ["Desligue e NÃO carregue", "Não use ar quente nem forno"], preco: "Diagnóstico: R$ 80", guia: ["guia-celular-molhou-agua.html", "Celular molhou"], servico: ["servico-celular.html", "Conserto de celular"] },
+    { t: "Lento ou travando", causa: "Armazenamento cheio ou problema de sistema", casa: ["Libere espaço e remova apps pesados", "Reinicie e teste sem cartão de memória"], preco: "Diagnóstico: R$ 80", guia: ["guia-celular-lento.html", "Celular lento"], servico: ["servico-celular.html", "Conserto de celular"] }
+  ]},
+  notebook: { rotulo: "Notebook", casos: [
+    { t: "Não liga", causa: "Conector de carga, carregador ou placa", casa: ["Teste o carregador e a tomada", "Segure o botão de ligar por 30 s sem carregador", "Tela preta? Teste um monitor externo"], preco: "Conector: R$ 200 · Diagnóstico: R$ 80", guia: ["guia-notebook-nao-liga.html", "Notebook não liga"], servico: ["servico-notebook.html", "Conserto de notebook"] },
+    { t: "Esquenta e desliga", causa: "Poeira e pasta térmica seca", casa: ["Use em superfície rígida e ventilada", "Não use em cama ou sofá"], preco: "Limpeza + pasta: R$ 150", guia: ["guia-console-superaquecendo.html", "Por que esquenta"], servico: ["servico-notebook.html", "Conserto de notebook"] },
+    { t: "Tela quebrada ou com listras", causa: "Painel ou cabo flat", casa: ["Teste em monitor externo para confirmar"], preco: "Tela: R$ 330", guia: ["guia-vale-a-pena-consertar.html", "Vale a pena consertar?"], servico: ["servico-notebook.html", "Conserto de notebook"] }
+  ]},
+  audio: { rotulo: "Áudio vintage (receiver, rádio, toca-discos)", casos: [
+    { t: "Zumbido ou som fraco", causa: "Capacitor envelhecido ou potenciômetro sujo", casa: ["Teste outra tomada e outro cabo", "Gire os botões: se piora, é sujeira"], preco: "Potenciômetro: R$ 120 · Recap: R$ 400+", guia: ["guia-audio-vintage-receiver.html", "Receiver vale restaurar?"], servico: ["servico-audio-vintage.html", "Áudio vintage"] },
+    { t: "Um canal mudo", causa: "Capacitor, transistor de saída ou solda", casa: ["Inverta os cabos das caixas para ver se o problema segue o canal"], preco: "Recap: R$ 400+", guia: ["guia-capacitor-estraga.html", "Capacitores e recap"], servico: ["servico-audio-vintage.html", "Áudio vintage"] },
+    { t: "Não liga ou cheiro de queimado", causa: "Fonte ou componente em curto", casa: ["Desligue da tomada e NÃO tente ligar de novo"], preco: "Diagnóstico: R$ 80", guia: ["guia-audio-vintage-receiver.html", "Receiver vale restaurar?"], servico: ["servico-audio-vintage.html", "Áudio vintage"] }
+  ]},
+  placa: { rotulo: "Placa / outro eletrônico", casos: [
+    { t: "Não liga", causa: "Fonte, curto ou componente queimado", casa: ["Confira a fonte/cabo", "Não ligue se houver cheiro de queimado"], preco: "Diagnóstico: R$ 80 (abatido no conserto)", guia: ["guia-seguranca-eletronica.html", "Segurança em eletrônica"], servico: ["servico-placa.html", "Conserto de placa"] },
+    { t: "Cheiro de queimado ou estalo", causa: "Componente em curto", casa: ["Desligue e não ligue de novo", "Não abra fontes sem saber descarregar capacitor"], preco: "Diagnóstico: R$ 80", guia: ["guia-seguranca-eletronica.html", "Segurança em eletrônica"], servico: ["servico-placa.html", "Conserto de placa"] },
+    { t: "Preciso recuperar dados", causa: "Mídia com defeito ou arquivo apagado", casa: ["Pare de usar o aparelho imediatamente", "Não instale programa de recuperação no mesmo disco"], preco: "Recuperação básica: R$ 300", guia: ["guia-recuperacao-de-dados.html", "Recuperação de dados"], servico: ["servico-placa.html", "Conserto de placa"] }
+  ]}
+};
+var elTipo = document.getElementById("tipo");
+var elSintoma = document.getElementById("sintoma");
+var elRes = document.getElementById("resultado");
+Object.keys(DADOS).forEach(function (k) {
+  var o = document.createElement("option");
+  o.value = k; o.textContent = DADOS[k].rotulo; elTipo.appendChild(o);
+});
+function listaSintomas() {
+  elSintoma.innerHTML = "";
+  DADOS[elTipo.value].casos.forEach(function (c, i) {
+    var o = document.createElement("option");
+    o.value = String(i); o.textContent = c.t; elSintoma.appendChild(o);
+  });
+  mostrar();
+}
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function mostrar() {
+  var caso = DADOS[elTipo.value].casos[Number(elSintoma.value)];
+  var msg = "Oi! Vim pelo site da Rebobina. Aparelho: " + DADOS[elTipo.value].rotulo + " - " + caso.t;
+  var link = WA + "?text=" + encodeURIComponent(msg);
+  var itens = caso.casa.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
+  elRes.innerHTML =
+    "<div class='card' style='border-color:var(--lime);margin-top:6px'>" +
+    "<div class='kicker' style='margin-bottom:6px'>Resultado</div>" +
+    "<h2>Provável: " + esc(caso.causa) + "</h2>" +
+    "<p style='margin-top:8px;font-size:14px'><b>Teste em casa:</b></p><ul>" + itens + "</ul>" +
+    "<p class='ref'><b>Referência:</b> " + esc(caso.preco) + "</p>" +
+    "<div class='cta' style='margin-top:14px'>" +
+    "<a class='btn btn-lime' href='" + link + "' target='_blank' rel='noopener'>Chamar no WhatsApp</a>" +
+    "<a class='btn btn-ghost' href='" + caso.guia[0] + "'>Ler: " + esc(caso.guia[1]) + "</a>" +
+    "<a class='btn btn-ghost' href='" + caso.servico[0] + "'>" + esc(caso.servico[1]) + "</a>" +
+    "</div>" +
+    "<p class='aviso'>Diagnóstico orientativo - o defeito real só se confirma na bancada.</p>" +
+    "</div>";
+}
+elTipo.addEventListener("change", listaSintomas);
+elSintoma.addEventListener("change", mostrar);
+listaSintomas();
+</script>
+</body>
+</html>
